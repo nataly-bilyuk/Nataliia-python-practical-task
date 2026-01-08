@@ -1,0 +1,25 @@
+1) How many countries had no recorded population data (0) for the year 2000? 
+List these countries along with their regions. 
+    59 countries, 
+    see 'No_recorded_population_in_2000.csv'
+2)Calculate the total population for all African countries in 2010. 
+Create a bar chart showing the population distribution across African countries in 2010. 
+    The total population of African countries in 2010 is  991.0 mln
+    see population_distribution_Africa_bar.png
+3)Determine the average population of countries in South America for the year 2000. 
+Highlight countries with populations above and below this average. Include the lists in your analysis.
+    The average population of SA countries in 200 was 24.5 mln
+    see 'SA_countries_with_high_population.csv'
+    'SA_countries_with_low_population.csv'
+4)Identify the countries with populations exceeding 1000 million in 2007. 
+Create a bar chart or scatter plot to display all countries' populations in 2007, marking those above 1000. 
+    Countries with population more than 1000 mln in 2007 were China(1310 mln) and India (1124 mln)
+    see world_population_2007_scatter.png
+5)Calculate the total population growth in Europe between 2000 and 2010. 
+Identify the top 5 European countries by population growth during this period, and 
+create a line plot showing the population changes of these countries from 2000 to 2010.
+    The total European population in 2000 was 714 mln
+    The total European population in 2010 was 706 mln
+    The population decreased by 8 mln
+    Top countries by population growth are Spain(6 mln), France(4 mln),United Kingdom(3 mln), Sweden/Italy/Netherlands/ireland (1 mln each)
+    see population_growth_europe.png
